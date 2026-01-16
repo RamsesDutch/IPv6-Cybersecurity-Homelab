@@ -45,7 +45,7 @@ The lab consists of Linux and Windows systems configured with static IPv6 addres
 Connectivity was verified using ICMPv6 between all systems.
 
 - Kali Linux → Metasploitable 2  
-  > ![Kali Linux successfully pinging Metasploitable 2 over IPv6](screenshots/kali-metasploitable-ping.png)
+  > ![Kali Linux successfully pinging Metasploitable 2 over IPv6](screenshots/Kali-Metasploitable-ping.png)
 
 - Ubuntu Desktop → Windows 10  
   > ![Ubuntu successfully pinging Windows 10 over IPv6](screenshots/Ubuntu-Windows10-ping.png)
@@ -77,5 +77,6 @@ This homelab will be used as a foundation for future security projects, includin
 
 Building this lab reinforced the importance of learning by implementation.  
 Careful configuration, validation, and documentation provide a stronger foundation than theory alone.
+
 
 
