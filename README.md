@@ -34,7 +34,7 @@ Working without IPv4 abstractions forces a deeper understanding of addressing, c
 
 All virtual machines are hosted in VirtualBox using an **Internal Network** to ensure isolation.
 
-> ![Diagram IPv6 Network]("diagrams/ipv6-topology.png")
+> ![IPv6 homelab topology](diagrams/ipv6-topology.png)
 
 The lab consists of Linux and Windows systems configured with static IPv6 addresses on a shared internal network.
 
@@ -77,3 +77,4 @@ This homelab will be used as a foundation for future security projects, includin
 
 Building this lab reinforced the importance of learning by implementation.  
 Careful configuration, validation, and documentation provide a stronger foundation than theory alone.
+
